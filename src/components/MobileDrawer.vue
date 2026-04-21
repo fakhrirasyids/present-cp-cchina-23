@@ -71,7 +71,7 @@ type NavItem = {
   label: string
 }
 
-const props = defineProps<{
+defineProps<{
   modelValue: boolean
   items: NavItem[]
 }>()
